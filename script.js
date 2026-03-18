@@ -7,6 +7,8 @@ status.textContent="Enter the Metaverse";
 
 const button=document.createElement("button");
 button.id="enterBtn";
+button.textContent="Enter";
+
 button.addEventListener("click",()=>{
   status.textContent="Entered the Metaverse";
 });
